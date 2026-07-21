@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tosh · Qaychi · Qog'oz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-grid"></div>
+<div class="bg-glow"></div>
+
+<div class="container">
+
+    <!-- Header -->
+    <header class="header">
+        <div class="title-wrapper">
+            <span class="title-line"></span>
+            <h1 class="game-title">TOSH · QAYCHI · QOG'OZ</h1>
+            <span class="title-line"></span>
+        </div>
+        <div class="score-board">
+            <div class="score-box player-score-box">
+                <div class="score-label">SIZ</div>
+                <div class="score-value" id="playerScore">0</div>
+            </div>
+            <div class="score-divider">:</div>
+            <div class="score-box bot-score-box">
+                <div class="score-label">BOT</div>
+                <div class="score-value" id="botScore">0</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Result -->
+    <div class="result-area">
+        <div class="result-text" id="resultText">
+            <span class="result-emoji" id="resultEmoji">⚔️</span>
+            <span id="resultMessage">Tanlov qiling!</span>
+        </div>
+        <div class="result-glow" id="resultGlow"></div>
+    </div>
+
+    <!-- Battle Arena -->
+    <div class="arena">
+        <div class="fighter-card player-card" id="playerCard">
+            <div class="fighter-label">👤 Siz</div>
+            <div class="fighter-img-wrap">
+                <img id="playerImg" src="rock.png" alt="Player" class="fighter-img">
+                <div class="fighter-ring"></div>
+            </div>
+        </div>
+
+        <div class="vs-center">
+            <div class="vs-text">VS</div>
+            <div class="vs-ring"></div>
+        </div>
+
+        <div class="fighter-card bot-card" id="botCard">
+            <div class="fighter-label">🤖 Bot</div>
+            <div class="fighter-img-wrap">
+                <img id="botImg" src="rock.png" alt="Bot" class="fighter-img">
+                <div class="fighter-ring"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Choose Buttons -->
+    <div class="choose-section">
+        <p class="choose-label">— Tanlovingizni qiling —</p>
+        <div class="game-buttons">
+
+            <button class="btn-choice" data-choice="rock.png" data-name="Tosh">
+                <div class="btn-inner">
+                    <img src="rock.png" alt="Tosh" class="btn-img">
+                    <div class="btn-pulse"></div>
+                </div>
+                <span class="btn-label">TOSH</span>
+            </button>
+
+            <button class="btn-choice" data-choice="scissors.png" data-name="Qaychi">
+                <div class="btn-inner">
+                    <img src="scissors.png" alt="Qaychi" class="btn-img">
+                    <div class="btn-pulse"></div>
+                </div>
+                <span class="btn-label">QAYCHI</span>
+            </button>
+
+            <button class="btn-choice" data-choice="paper.png" data-name="Qog'oz">
+                <div class="btn-inner">
+                    <img src="paper.png" alt="Qog'oz" class="btn-img">
+                    <div class="btn-pulse"></div>
+                </div>
+                <span class="btn-label">QOG'OZ</span>
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Reset -->
+    <button class="reset-btn" id="resetBtn">↺ Qaytadan boshlash</button>
+
+</div>
+
+<!-- Particles -->
+<div class="particles" id="particles"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
